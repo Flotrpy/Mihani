@@ -29,16 +29,16 @@ interface TerminalPaneProps {
 
 const XTERM_THEMES = {
   dark: {
-    background: "#0f0b1a",
-    foreground: "#ece7f9",
-    cursor: "#9b7cff",
-    selectionBackground: "#33285a",
+    background: "#0a0c0f",
+    foreground: "#e4e7eb",
+    cursor: "#56b4e9",
+    selectionBackground: "#24415a",
   },
   light: {
-    background: "#1a1526",
-    foreground: "#ece7f9",
-    cursor: "#7c5cff",
-    selectionBackground: "#33285a",
+    background: "#12151a",
+    foreground: "#e6e9ee",
+    cursor: "#56b4e9",
+    selectionBackground: "#24415a",
   },
 };
 

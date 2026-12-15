@@ -9,6 +9,7 @@ import { useTestCommand } from "./hooks/useTestCommand";
 import { TerminalTabs, type TerminalTabsHandle } from "./components/TerminalTabs";
 import { GitStatusPanel } from "./components/GitStatusPanel";
 import { AgentLauncher, type AgentDefinition } from "./components/AgentLauncher";
+import { Icon } from "./components/Icon";
 import { SettingsPanel } from "./components/SettingsPanel";
 import { RemoteCommitRequest } from "./components/RemoteCommitRequest";
 import "./App.css";
@@ -77,7 +78,8 @@ function App() {
             aria-label={keepAwake ? "Keep awake: on" : "Keep awake: off"}
             aria-pressed={keepAwake}
           >
-            {keepAwake ? "◉ Awake" : "○ Awake"}
+            <Icon name="power" size={14} />
+            <span>Awake</span>
           </button>
           <button
             className="theme-toggle"
@@ -85,7 +87,7 @@ function App() {
             title="Settings"
             aria-label="Open settings"
           >
-            ⚙
+            <Icon name="gear" />
           </button>
           <button
             className="theme-toggle"
@@ -93,7 +95,7 @@ function App() {
             title="Toggle theme"
             aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
           >
-            {theme === "dark" ? "☾" : "☀"}
+            <Icon name={theme === "dark" ? "moon" : "sun"} />
           </button>
         </div>
       </header>
@@ -112,7 +114,7 @@ function App() {
                   aria-label="Reveal workspace folder in file manager"
                   onClick={() => revealItemInDir(path)}
                 >
-                  ⤢
+                  <Icon name="external" size={14} />
                 </button>
               </div>
             )}
