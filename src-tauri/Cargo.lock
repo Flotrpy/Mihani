@@ -2395,7 +2395,7 @@ dependencies = [
 
 [[package]]
 name = "mihani"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "anyhow",
  "axum",
