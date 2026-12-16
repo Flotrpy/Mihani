@@ -1,3 +1,4 @@
+import { Icon } from "./Icon";
 import { useEffect, useRef, useState } from "react";
 import { invoke } from "@tauri-apps/api/core";
 import { DiffViewer } from "./DiffViewer";
@@ -122,11 +123,11 @@ export function GitStatusPanel({ path }: { path: string }) {
   return (
     <div className="git-panel">
       <div className="git-panel-header">
-        <span className="git-branch">⎇ {status.branch}</span>
+        <span className="git-branch"><Icon name="branch" size={14} /> {status.branch}</span>
         {(status.ahead > 0 || status.behind > 0) && (
           <span className="git-sync">
-            {status.ahead > 0 && `↑${status.ahead}`}
-            {status.behind > 0 && `↓${status.behind}`}
+            {status.ahead > 0 && <span className="git-sync-count"><Icon name="up" size={12} />{status.ahead}</span>}
+            {status.behind > 0 && <span className="git-sync-count"><Icon name="down" size={12} />{status.behind}</span>}
           </span>
         )}
       </div>
